@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Terras Divididas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap" rel="stylesheet">
+
+<!-- SWIPER (EFEITO DE VIRAR PÁGINA) -->
+<link rel="stylesheet" href="https://unpkg.com/swiper@11/swiper-bundle.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="menu-btn" onclick="abrirMenu()">☰</div>
+
+<div id="menu" class="menu">
+  <a href="#" onclick="mostrar('sec1')">📖 História 1 + Quiz</a>
+  <a href="#" onclick="mostrar('sec2')">📖 História 2 + Quiz</a>
+  <a href="#" onclick="mostrar('relatos')">📜 Relatos</a>
+</div>
+
+<div class="container">
+
+<h1>📖 HISTÓRIA EM QUADRINHOS</h1>
+
+<!-- ================= HISTÓRIA 1 ================= -->
+<div id="sec1" class="secao">
+
+<h2>Imperialismo 👑</h2>
+
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide"><img src="cap.jpg"></div>
+    <div class="swiper-slide"><img src="pagina1.png"></div>
+    <div class="swiper-slide"><img src="pagina2.png"></div>
+    <div class="swiper-slide"><img src="pagina3.png"></div>
+    <div class="swiper-slide"><img src="pagina4.png"></div>
+    <div class="swiper-slide"><img src="pagina5.jpg"></div>
+
+  </div>
+</div>
+
+<!-- QUIZ 1 -->
+<div class="quiz">
+<h2>🧠 Quiz Imperialismo</h2>
+
+<p id="pergunta1"></p>
+
+<div class="respostas1">
+  <button onclick="responder1(this)"></button>
+  <button onclick="responder1(this)"></button>
+  <button onclick="responder1(this)"></button>
+</div>
+
+<p id="resultado1"></p>
+<button onclick="proximaPergunta1()" id="btnProx1" style="display:none;">Próxima</button>
+</div>
+
+</div>
+
+<!-- ================= HISTÓRIA 2 ================= -->
+<div id="sec2" class="secao">
+
+<h2>Revolução Industrial ⚙️</h2>
+
+<div class="swiper mySwiper2">
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide"><img src="capaa.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag1.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag2.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag3.jpg"></div>
+    <div class="swiper-slide"><img src="hq2_pag4.jpg"></div>
+
+  </div>
+</div>
+
+<!-- QUIZ 2 -->
+<div class="quiz">
+<h2>🧠 Quiz Revolução Industrial</h2>
+
+<p id="pergunta2"></p>
+
+<div class="respostas2">
+  <button onclick="responder2(this)"></button>
+  <button onclick="responder2(this)"></button>
+  <button onclick="responder2(this)"></button>
+</div>
+
+<p id="resultado2"></p>
+<button onclick="proximaPergunta2()" id="btnProx2" style="display:none;">Próxima</button>
+</div>
+
+</div>
+
+<!-- ================= RELATOS ================= -->
+<div id="relatos" class="secao">
+
+<h2>📜 Relatos Históricos</h2>
+
+<div class="relato">
+
+<h3>Relato Histórico do Imperialismo no Congo (1904)</h3>
+
+<p>No início do século XX, o diplomata britânico Roger Casement foi enviado ao Congo para investigar abusos coloniais do rei Leopoldo II.</p>
+
+<p>Havia trabalho forçado, violência e exploração da borracha.</p>
+
+<p>O relatório denunciou as atrocidades e causou impacto internacional.</p>
+
+<h4>📚 Referências</h4>
+<ul>
+  <li><a href="https://en.wikipedia.org/wiki/Casement_Report" target="_blank">Wikipedia - Casement Report</a></li>
+</ul>
+
+</div>
+
+<hr>
+
+<div class="relato">
+
+<h3>Trabalhador na Revolução Industrial</h3>
+
+<p>Trabalhadores relatavam jornadas de até 16 horas em fábricas insalubres.</p>
+
+<p>Crianças também eram exploradas no trabalho industrial.</p>
+
+<h4>📚 Referência</h4>
+<ul>
+  <li><a href="https://studylib.net/doc/industrial-revolution" target="_blank">Industrial Revolution Docs</a></li>
+</ul>
+
+</div>
+
+<!-- ================= CRÉDITOS ================= -->
+<div class="creditos">
+
+<h2>🏫 Colégio</h2>
+<p>Colégio Técnico Mario Barbom</p>
+
+<h2>🎓 Ano</h2>
+<p>2º Ano</p>
+
+<h2>👥 Integrantes</h2>
+
+<ul>
+  <li>Bianca Abreu</li>
+  <li>Elloise Ferreira</li>
+  <li>Iasmin Matos</li>
+  <li>Kevin Pereira</li>
+  <li>Laura Dias</li>
+  <li>Raizza Oliveira</li>
+  <li>Paulo Henrique</li>
+  <li>Vitoria Yasmin</li>
+</ul>
+
+</div>
+
+</div>
+
+<!-- SWIPER -->
+<script src="https://unpkg.com/swiper@11/swiper-bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+  const swiper1 = new Swiper(".mySwiper", {
+    effect: "flip",
+    grabCursor: true
+  });
+
+  const swiper2 = new Swiper(".mySwiper2", {
+    effect: "flip",
+    grabCursor: true
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(to bottom, #0f0c08, #1f1a14);
+  color: #f5e6c8;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* MENU */
+.menu-btn {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 1000;
+  color: #f5e6c8;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: -220px;
+  width: 200px;
+  height: 100%;
+  background: #111;
+  padding-top: 60px;
+  transition: 0.3s;
+}
+
+.menu.ativo { left: 0; }
+
+.menu a {
+  display: block;
+  padding: 15px;
+  color: #f5e6c8;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background: #3a2416;
+}
+
+/* SEÇÕES */
+.secao { display: none; }
+
+/* HQ */
+.viewer img {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* BOTÕES */
+.controls button {
+  background: #2b1b10;
+  color: #f5e6c8;
+  border: 1px solid #8b6b3d;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* QUIZ */
+.quiz {
+  background: rgba(0,0,0,0.4);
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.quiz button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  background: #1f1a14;
+  color: #f5e6c8;
+  border: 1px solid #8b6b3d;
+}
+
+/* RELATOS */
+.relato {
+  background: rgba(0,0,0,0.5);
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 800px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.relato h3 {
+  color: #d6b36a;
+}
+.creditos {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 10px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.creditos h2 {
+  color: #d6b36a;
+  margin-top: 15px;
+}
+
+.creditos ul {
+  list-style: none;
+  padding: 0;
+}
+
+.creditos li {
+  padding: 5px 0;
+}
+
+.swiper {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+.swiper-slide img {
+  width: 100%;
+  border-radius: 10px;
+}
